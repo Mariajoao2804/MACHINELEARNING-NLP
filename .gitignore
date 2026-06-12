@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# Dados e resultados (opcional, remova se quiser subir os arquivos Excel/CSV)
+*.xlsx
+relatorio_execucao.json

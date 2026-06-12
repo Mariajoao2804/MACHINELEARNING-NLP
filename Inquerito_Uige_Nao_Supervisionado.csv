@@ -1,0 +1,124 @@
+Unnamed: 0,Município,Bairro,Nome do mercado,Localização,Género,Idade,Membros do agregado familiar,Com que frequência vem a este mercado?,Quais tipo de alimentos costuma comprar aqui?,"Dos que marcou acima, qual compra em MAIOR quantidade por semana?",Quanto gasta em média por visita ao mercado?,O que mais influencia a sua compra?,Gasto_Limpo,Gasto_Numerico,Membros_Familia,Perfil_Consumidor
+Ficha 3,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Beterraba e Melancia,Até 5000 KZ,Variedade de produto,Até 5000 KZ,3500.0,6,0
+Ficha 4,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho)","Couve, Alface",2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 5,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,4,2 - 3 Vezes por semana,"Cereais/Grãos (arroz, milho, feijão) ","Feijão, Milho",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 6,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,2 -3 Vezes por semana,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Abacate, Banana",2000 KZ,Confiança no vendedor,2000 KZ,2000.0,6,0
+Ficha 7,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,Todos os dias,"Carne bovina , Hortaliças/Folhas (couve, alface, rama, repolho)",Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 8,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,8,2 - 3 Vezes por semana,"Peixe seco/bacalhau, Temperos (alho, jindungo, louro, gengibre, caldo-jumbo)",Peixe seco,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 9,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,3,2 - 3 Vezes por semana,"Peixe fresco, Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,3,0
+Ficha 13,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,7,2 -3 Vezes por semana,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,7,2
+Ficha 14,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,2 - 3 Vezes por semana," Pão,Laticínios (leite, iogurte) , Ovos","Pão, Outros",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 15,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,6,De 15 em 15 Dias,"Enlatados, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Enlatados, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,6,0
+Ficha 16,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,9,Todos os dias,"Peixe fresco, Carne bovina",Peixe fresco,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 17,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,4,De 15 em 15 Dias,Peixe seco/bacalhau,Peixe seco/bacalhau,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 18,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Ovos, Pão",Ovos,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 19,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 20,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,De 15 em 15 Dias,Enlatados,Enlatados,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 21,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,5.001 - 10.000 KZ,Confiança no vendedor,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 22,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó",Farinhas/Fuba (milho),2000 KZ,Confiança no vendedor,2000 KZ,2000.0,8,2
+Ficha 23,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas ,2000 KZ,Confiança no vendedor,2000 KZ,2000.0,9,2
+Ficha 24,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Legumes (tomate, cebola, batata, quiabo)",Legumes,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 26,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,7,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó)",Farinhas/Fuba (milho,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 27,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,3,1 Vez Por mêS," Pão, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Pão, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 28,Uíge,Centro da Cidade,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 31,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,7,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 32,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,9,Todos os dias,Carne bovina ,Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,9,1
+Ficha 33,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho,Ovos)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 34,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,11,Todos os dias,Peixe seco/bacalhau,Peixe seco/bacalhau,2000 KZ,Qualidade,2000 KZ,2000.0,11,2
+Ficha 35,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 36,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,10,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,10,2
+Ficha 41,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,3,De 15 em 15 Dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 42,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,9,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,9,2
+Ficha 43,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,4,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 46,Uíge,Mbemba Ngango,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,11,Todos os dias,Outros,Outros,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,11,1
+Ficha 50,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,8, 1 vez por semana,"Enlatados, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Enlatados, Frutas",2000 KZ,Preço,2000 KZ,2000.0,8,2
+Ficha 51,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,6, 1 vez por semana,Outros,Outros,Até 5000 KZ,Preço,Até 5000 KZ,3500.0,6,0
+Ficha 52,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,9, 1 vez por semana,Enlatados,Enlatados,Até 5000 KZ,Preço,Até 5000 KZ,3500.0,9,2
+Ficha 53,Uíge,Popular,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,8, 1 vez por semana,Outros,Outros,5.001 - 10.000 KZ,Preço,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 56,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,1 vez por mês,"Laticínios (leite, iogurte)",Laticínios (leite),2000 KZ,Preço,2000 KZ,2000.0,6,0
+Ficha 57,Uíge,Popular,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,6,2 - 3 Vezes por semana,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 58,Uíge,Popular,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,6,2  - 3  Vezes por semana,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,6,0
+Ficha 59,Uíge,Popular,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,9, 1 vez por semana,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 60,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,4, 1 vez por semana,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 61,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6, 1 vez por semana,Outros,Outros,2000 KZ,Perto de casa/trabalho,2000 KZ,2000.0,6,0
+Ficha 67,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 68,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,3,Todos os dias,Outros,Compra,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 69,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,7,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,7,2
+Ficha 71,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,4,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 72,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,2 - 3 Vezes por semana,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 73,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,5,2 - 3 Vezes por semana,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,5,0
+Ficha 75,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,2,De 15 em 15 dias,Outros,Outros,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,2,1
+Ficha 76,Uíge,Popular,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,1 vez por mês,"Carne bovina , Hortaliças/Folhas (couve, alface, rama, repolho)","Carne bovina , Hortaliças/Folhas",5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,6,1
+Ficha 77,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,De 15 em 15 dias,Outros,Outros,5.001 - 10.000 KZ,Preço,5.001 - 10.000 KZ,7500.0,6,1
+Ficha 84,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,10,Todos os dias,Outros,Outros,2000 KZ,Perto de casa/trabalho,2000 KZ,2000.0,10,2
+Ficha 85,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,2 - 3 Vezes por semana,Outros,Outros,2000 KZ,Variedade de produto,2000 KZ,2000.0,6,0
+Ficha 86,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,7,2 - 3 Vezes por semana,Peixe seco/bacalhau,Peixe seco/bacalhau,Até 5000 KZ,Variedade de produto,Até 5000 KZ,3500.0,7,2
+Ficha 89,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,5,Todos os dias,"Cereais/Grãos (arroz, milho, feijão) ",Cereais/Grãos,2000 KZ,Preço,2000 KZ,2000.0,5,0
+Ficha 91,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,7, 1 vez por semana,Outros,Outros,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,7,1
+Ficha 95,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,4,De 15 em 15 dias,"Hortaliças/Folhas (couve, alface, rama, repolho",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 96,Uíge,Papelão,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,4,2 - 3 Vezes por semana,"Legumes (tomate, cebola, batata, quiabo)",Legumes,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 98,Uíge,Dunga,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,Todos os dias,"Cereais/Grãos (arroz, milho, feijão) ,Peixe fresco)",Cereais/Grãos ,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,6,1
+Ficha 102,Uíge,Dunga,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Beterraba e Melancia,Até 5000 KZ,Variedade de produto,Até 5000 KZ,3500.0,6,0
+Ficha 103,Uíge,Dunga,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho)","Couve, Alface",2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 104,Uíge,Dunga,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,4,2 - 3 Vezes por semana,"Cereais/Grãos (arroz, milho, feijão) ","Feijão, Milho",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 105,Uíge,Dunga,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,2 -3 Vezes por semana,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Abacate, Banana",2000 KZ,Confiança no vendedor,2000 KZ,2000.0,6,0
+Ficha 106,Uíge,Candombe novo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,Todos os dias,"Carne bovina , Hortaliças/Folhas (couve, alface, rama, repolho)",Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 107,Uíge,Candombe novo,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,8,2 - 3 Vezes por semana,"Peixe seco/bacalhau, Temperos (alho, jindungo, louro, gengibre, caldo-jumbo)",Peixe seco,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 108,Uíge,Candombe novo,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,3,2 - 3 Vezes por semana,"Peixe fresco, Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,3,0
+Ficha 112,Uíge,Candombe novo,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,7,2 -3 Vezes por semana,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,7,2
+Ficha 113,Uíge,Candombe novo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,2 - 3 Vezes por semana," Pão,Laticínios (leite, iogurte) , Ovos","Pão, Outros",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 114,Uíge,Candombe novo,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,6,De 15 em 15 Dias,"Enlatados, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Enlatados, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,6,0
+Ficha 115,Uíge,Candombe novo,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,9,Todos os dias,"Peixe fresco, Carne bovina",Peixe fresco,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 116,Uíge,candombe Velho,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,4,De 15 em 15 Dias,Peixe seco/bacalhau,Peixe seco/bacalhau,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 117,Uíge,candombe Velho,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Ovos, Pão",Ovos,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 118,Uíge,candombe Velho,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 119,Uíge,candombe Velho,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,De 15 em 15 Dias,Enlatados,Enlatados,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 120,Uíge,candombe Velho,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,5.001 - 10.000 KZ,Confiança no vendedor,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 121,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó",Farinhas/Fuba (milho),2000 KZ,Confiança no vendedor,2000 KZ,2000.0,8,2
+Ficha 122,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas ,2000 KZ,Confiança no vendedor,2000 KZ,2000.0,9,2
+Ficha 123,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Legumes (tomate, cebola, batata, quiabo)",Legumes,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 125,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,7,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó)",Farinhas/Fuba (milho,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 126,Uíge,Kixicongo,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,3,1 Vez Por mêS," Pão, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Pão, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 127,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 130,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,7,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 131,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,9,Todos os dias,Carne bovina ,Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,9,1
+Ficha 132,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho,Ovos)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 133,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,11,Todos os dias,Peixe seco/bacalhau,Peixe seco/bacalhau,2000 KZ,Qualidade,2000 KZ,2000.0,11,2
+Ficha 134,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 135,Uíge,Kixicongo,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,10,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,10,2
+Ficha 140,Uíge,Kixicongo,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,3,De 15 em 15 Dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 141,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,9,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,9,2
+Ficha 142,Uíge,Kixicongo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,4,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 145,Uíge,14,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,11,Todos os dias,Outros,Outros,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,11,1
+Ficha 151,Uíge,"Ana Candande , vulgo (Gai)",Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Beterraba e Melancia,Até 5000 KZ,Variedade de produto,Até 5000 KZ,3500.0,6,0
+Ficha 152,Uíge,"Ana Candande , vulgo (Gai)",Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho)","Couve, Alface",2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 153,Uíge,"Ana Candande , vulgo (Gai)",Mercado Municipal,Urbana,Feminino,Menos de 25 anos,4,2 - 3 Vezes por semana,"Cereais/Grãos (arroz, milho, feijão) ","Feijão, Milho",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 154,Uíge,"Ana Candande , vulgo (Gai)",Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,2 -3 Vezes por semana,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Abacate, Banana",2000 KZ,Confiança no vendedor,2000 KZ,2000.0,6,0
+Ficha 155,Uíge,Bem-vindo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,Todos os dias,"Carne bovina , Hortaliças/Folhas (couve, alface, rama, repolho)",Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 156,Uíge,Bem-vindo,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,8,2 - 3 Vezes por semana,"Peixe seco/bacalhau, Temperos (alho, jindungo, louro, gengibre, caldo-jumbo)",Peixe seco,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 157,Uíge,Bem-vindo,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,3,2 - 3 Vezes por semana,"Peixe fresco, Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,3,0
+Ficha 161,Uíge,Bem-vindo,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,7,2 -3 Vezes por semana,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,7,2
+Ficha 162,Uíge,Bem-vindo,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,2 - 3 Vezes por semana," Pão,Laticínios (leite, iogurte) , Ovos","Pão, Outros",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 163,Uíge,Bem-vindo,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,6,De 15 em 15 Dias,"Enlatados, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Enlatados, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,6,0
+Ficha 164,Uíge,Pedreira,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,9,Todos os dias,"Peixe fresco, Carne bovina",Peixe fresco,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,9,2
+Ficha 165,Uíge,Pedreira,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,4,De 15 em 15 Dias,Peixe seco/bacalhau,Peixe seco/bacalhau,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,4,0
+Ficha 166,Uíge,Pedreira,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Ovos, Pão",Ovos,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 167,Uíge,Pedreira,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 168,Uíge,Pedreira,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,De 15 em 15 Dias,Enlatados,Enlatados,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 169,Uíge,Catapa,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,5.001 - 10.000 KZ,Confiança no vendedor,5.001 - 10.000 KZ,7500.0,8,1
+Ficha 170,Uíge,Catapa,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó",Farinhas/Fuba (milho),2000 KZ,Confiança no vendedor,2000 KZ,2000.0,8,2
+Ficha 171,Uíge,Catapa,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,9,De 15 em 15 Dias,"Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)",Frutas ,2000 KZ,Confiança no vendedor,2000 KZ,2000.0,9,2
+Ficha 172,Uíge,Guengue,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,6,De 15 em 15 Dias,"Legumes (tomate, cebola, batata, quiabo)",Legumes,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 174,Uíge,Guengue,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,7,De 15 em 15 Dias,"Farinhas/Fuba (milho, bombó)",Farinhas/Fuba (milho,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 175,Uíge,Guengue,Mercado Municipal,Urbana,Masculino,Não gostaria de responder,3,1 Vez Por mêS," Pão, Frutas (banana, manga, abacate, laranja, ananás, beterraba, melancia)","Pão, Frutas",Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 176,Uíge,Guengue,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,8,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,8,2
+Ficha 179,Uíge,Paco,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,7,1 Vez Por mêS,"Hortaliças/Folhas (couve, alface, rama, repolho)",Hortaliças/Folhas,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,7,2
+Ficha 180,Uíge,Inka,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,9,Todos os dias,Carne bovina ,Carne bovina,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,9,1
+Ficha 181,Uíge,Inka,Mercado Municipal,Urbana,Feminino,Menos de 25 anos,6,Todos os dias,"Hortaliças/Folhas (couve, alface, rama, repolho,Ovos)",Hortaliças/Folhas,2000 KZ,Qualidade,2000 KZ,2000.0,6,0
+Ficha 182,Uíge,Inka,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,11,Todos os dias,Peixe seco/bacalhau,Peixe seco/bacalhau,2000 KZ,Qualidade,2000 KZ,2000.0,11,2
+Ficha 183,Uíge,Inka,Mercado Municipal,Urbana,Feminino,Entre 26 e 55 anos,8,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,8,2
+Ficha 184,Uíge,Inka,Mercado Municipal,Urbana,Masculino,Entre 26 e 55 anos,10,Todos os dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,10,2
+Ficha 189,Uíge,Kigima,Mercado Municipal,Urbana,Masculino,Menos de 25 anos,3,De 15 em 15 Dias,Outros,Outros,Até 5000 KZ,Qualidade,Até 5000 KZ,3500.0,3,0
+Ficha 190,Uíge,Kigima,Mercado Municipal,Urbana,Feminino,Acima de 55 anos,9,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,9,2
+Ficha 191,Uíge,Kigima,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,4,Todos os dias,Outros,Outros,2000 KZ,Qualidade,2000 KZ,2000.0,4,0
+Ficha 194,Uíge,Kituma,Mercado Municipal,Urbana,Feminino,Não gostaria de responder,11,Todos os dias,Outros,Outros,5.001 - 10.000 KZ,Qualidade,5.001 - 10.000 KZ,7500.0,11,1
