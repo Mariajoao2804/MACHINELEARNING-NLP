@@ -40,7 +40,7 @@ O pipeline está dividido em quatro módulos principais:
 
 1. Clone o repositório:**
 
-   git clone https://github.com/SEU_USUARIO/NLP-PROJECTO.git
+   git clone https://github.com/Mariajoao2804/MACHINELEARNING-NLP.git
    cd NLP-PROJECTO
    
 
